@@ -1,4 +1,4 @@
-# Storage Estimator   - Main Version
+# Storage Estimator
 
 ## Purpose
 This Python program estimates how much storage a set of files needs and how long
