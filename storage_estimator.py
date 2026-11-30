@@ -1,7 +1,7 @@
 student_name = input("Enter your name: ")
 # input() returns text, so convert to int/float for calculations
 file_count = int(input("Enter number of files: ")) 
-average_size_mb = float(input("Enter average file size in MB: "))   
+average_size_mb = float(input("Enter average file size in MB: "))
 upload_speed_mbps = float(input("Enter upload speed in Mbps: "))
 number_of_backup_copies = int(input("Enter number of backup copies: "))
 total_mb = file_count * average_size_mb   
